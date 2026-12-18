@@ -1,0 +1,72 @@
+"a" = (/turf/ground,/area)
+"b" = (/turf/wall,/area)
+"c" = (/obj/items/ladder_up,/turf/ground,/area)
+"d" = (/turf/ground,/area)
+"e" = (/mob,/turf/ground,/area)
+"f" = (/obj/items/ladder,/turf/ground,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaabbbbbbaaaaaaaaaaaaaaaaa
+aaaaaaabcddcbaaaaaaaaaaaaaaaaa
+aaaaaaabddbdbaaaaaaaaaaaaaaaaa
+aaaaaaabddbdbaaaaaaaaaaaaaaaaa
+aaaaaaabbbbbbaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+"}
+
+(1,1,2) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaabbbbbbbbbbbbaaaaaaaaaaaaa
+aaaaabddddddddddbaaaaaaaaaaaaa
+aaaaabdbbbbbbbbdbaaaaaaaaaaaaa
+aaaaabdbedddddbdbaaaaaaaaaaaaa
+aaaaabdbbdbbbdbdbaaaaaaaaaaaaa
+aaaaabdbfedfbdbdbaaaaaaaaaaaaa
+aaaaabdbdbbdbdbdbaaaaaaaaaaaaa
+aaaaabdbdbbdbdbdbaaaaaaaaaaaaa
+aaaaabdbdbbdbdbdbaaaaaaaaaaaaa
+aaaaabdbdbbdbdbdbaaaaaaaaaaaaa
+aaaaabdbddddbdbdbaaaaaaaaaaaaa
+aaaaabdbbbbbbdbdbaaaaaaaaaaaaa
+aaaaabddddddddbdbaaaaaaaaaaaaa
+aaaaabbbbbbbbbbbbaaaaaaaaaaaaa
+"}
